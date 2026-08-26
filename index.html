@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Al Noman Robin | Robotics &amp; CS Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Al Noman Robin</title>
   <meta name="description" content="Personal portfolio of MD Alnoman Robin Mrida – CS Engineer, Robotics enthusiast, ML researcher, and President of DIU Robotics Club." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -36,7 +36,7 @@
 <canvas id="particle-canvas"></canvas>
 <nav id="navbar" class="navbar">
   <div class="nav-container">
-    <a href="#home" class="nav-logo"><span class="logo-bracket">[</span><span class="logo-text">ROBIN</span><span class="logo-bracket">]</span></a>
+    <a href="#home" class="nav-logo" aria-label="Al Noman Robin Home"><span class="logo-bracket">[</span><span class="logo-text">ROBIN</span><span class="logo-bracket">]</span></a>
     <ul class="nav-links" id="nav-links">
       <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
       <li><a href="#about" class="nav-link" data-section="about">About</a></li>
@@ -47,23 +47,23 @@
       <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
     </ul>
     <div class="nav-right">
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle Day/Night Mode">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle Day/Night Mode">
         <span class="theme-icon theme-icon--sun">☀️</span>
         <span class="theme-icon theme-icon--moon">🌙</span>
       </button>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
-<div class="mobile-menu glass" id="mobile-menu">
+<div class="mobile-menu glass" id="mobile-menu" aria-label="Mobile navigation">
   <ul>
-    <li><a href="#home" class="mobile-nav-link">Home</a></li>
-    <li><a href="#about" class="mobile-nav-link">About</a></li>
-    <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
-    <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
-    <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
-    <li><a href="#publications" class="mobile-nav-link">Research</a></li>
-    <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+    <li><a href="#about" class="mobile-nav-link" data-section="about">About</a></li>
+    <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+    <li><a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a></li>
+    <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+    <li><a href="#publications" class="mobile-nav-link" data-section="publications">Research</a></li>
+    <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
   </ul>
 </div>
 <main>
@@ -146,7 +146,7 @@
         </div>
         <div class="about-info">
           <h3>MD Alnoman Robin Mrida</h3>
-          <p class="about-role">CSE Student &middot; Robotics President &middot; ML Researcher</p>
+          <p class="about-role">CSE Student &middot; President DIURC &middot; ML Researcher</p>
           <p class="about-location">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             Dhaka, Bangladesh
@@ -284,20 +284,20 @@
       <button class="filter-btn" data-filter="software" id="filter-software">Software</button>
     </div>
     <div class="projects-grid" id="projects-grid">
-      <div class="project-card glass reveal-item" data-category="robotics"><div class="project-header"><span class="project-icon">&#129302;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Autonomous Robot</h3><p>Self-navigating robot prototype capable of obstacle detection and automatic movement using sensors and microcontrollers.</p><div class="project-tags"><span>Arduino</span><span>Sensors</span><span>Robotics</span></div></div>
-      <div class="project-card glass reveal-item" data-category="robotics"><div class="project-header"><span class="project-icon">&#128739;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Line Following Robot (LFR)</h3><p>Autonomously follows a predefined path using IR sensors, motor drivers, and microcontroller-based control logic.</p><div class="project-tags"><span>IR Sensors</span><span>Motor Driver</span><span>MCU</span></div></div>
-      <div class="project-card glass reveal-item" data-category="robotics"><div class="project-header"><span class="project-icon">&#128293;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Fire Fighting Robot</h3><p>Autonomous robot detecting and extinguishing fire using flame sensors, microcontroller, motor drivers, and water-pump system.</p><div class="project-tags"><span>Flame Sensor</span><span>Arduino</span><span>Robotics</span></div></div>
-      <div class="project-card glass reveal-item" data-category="robotics"><div class="project-header"><span class="project-icon">&#128167;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Water Dust Collector Robot</h3><p>Robotic cleaning system collecting water and dust from surfaces using motors, suction mechanisms and MCU control.</p><div class="project-tags"><span>Robotics</span><span>Motors</span><span>MCU</span></div></div>
-      <div class="project-card glass reveal-item" data-category="web"><div class="project-header"><span class="project-icon">&#128722;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>E-Commerce Website</h3><p>Full-stack styled e-commerce website featuring product listings, cart functionality, and a user-friendly interface.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
-      <div class="project-card glass reveal-item" data-category="web"><div class="project-header"><span class="project-icon">&#129518;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Scientific Calculator</h3><p>Responsive web-based calculator capable of handling basic to advanced mathematical operations.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
-      <div class="project-card glass reveal-item" data-category="web"><div class="project-header"><span class="project-icon">&#128241;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>QR Code Generator</h3><p>Web-based QR code generator converting text or URLs into scannable QR codes using JavaScript libraries.</p><div class="project-tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div>
-      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#127979;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Attendance Management System</h3><p>Object-oriented system to efficiently store, update, and manage student attendance records.</p><div class="project-tags"><span>Java</span><span>OOP</span><span>Database</span></div></div>
-      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#127807;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Smart Plant Guardian</h3><p>Automated planting system monitoring soil moisture and controlling water supply for optimal plant growth.</p><div class="project-tags"><span>Sensors</span><span>Automation</span><span>IoT</span></div></div>
-      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#127968;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Smart Home System</h3><p>Home automation enabling remote control of appliances using sensors, microcontrollers, and wireless communication.</p><div class="project-tags"><span>IoT</span><span>Wireless</span><span>Automation</span></div></div>
-      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#127752;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>ColorTrace</h3><p>Color detection and tracking tool processing colors from images or input data. Also a published research paper.</p><div class="project-tags"><span>Python</span><span>Image Processing</span><span>Research</span></div></div>
-      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#128177;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Currency Converter</h3><p>Console-based currency converter performing real-time conversions between major currencies using conditional logic.</p><div class="project-tags"><span>C</span><span>CLI</span><span>Logic</span></div></div>
-      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#128230;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>FileFlax Project</h3><p>File management system for organizing, storing, and managing files efficiently with a simple user interface.</p><div class="project-tags"><span>Software</span><span>File System</span><span>UI</span></div></div>
-      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#128228;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link">&#128279;</a></div><h3>Voting System</h3><p>Secure voting system with vote casting, validation, counting, and result generation features.</p><div class="project-tags"><span>Security</span><span>Logic</span><span>System Design</span></div></div>
+      <div class="project-card glass reveal-item" data-category="robotics"><div class="project-header"><span class="project-icon">&#129302;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Autonomous Robot project on GitHub">&#128279;</a></div><h3>Autonomous Robot</h3><p>Self-navigating robot prototype capable of obstacle detection and automatic movement using sensors and microcontrollers.</p><div class="project-tags"><span>Arduino</span><span>Sensors</span><span>Robotics</span></div></div>
+      <div class="project-card glass reveal-item" data-category="robotics"><div class="project-header"><span class="project-icon">&#128739;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Line Following Robot project on GitHub">&#128279;</a></div><h3>Line Following Robot (LFR)</h3><p>Autonomously follows a predefined path using IR sensors, motor drivers, and microcontroller-based control logic.</p><div class="project-tags"><span>IR Sensors</span><span>Motor Driver</span><span>MCU</span></div></div>
+      <div class="project-card glass reveal-item" data-category="robotics"><div class="project-header"><span class="project-icon">&#128293;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Fire Fighting Robot project on GitHub">&#128279;</a></div><h3>Fire Fighting Robot</h3><p>Autonomous robot detecting and extinguishing fire using flame sensors, microcontroller, motor drivers, and water-pump system.</p><div class="project-tags"><span>Flame Sensor</span><span>Arduino</span><span>Robotics</span></div></div>
+      <div class="project-card glass reveal-item" data-category="robotics"><div class="project-header"><span class="project-icon">&#128167;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Water Dust Collector Robot project on GitHub">&#128279;</a></div><h3>Water Dust Collector Robot</h3><p>Robotic cleaning system collecting water and dust from surfaces using motors, suction mechanisms and MCU control.</p><div class="project-tags"><span>Robotics</span><span>Motors</span><span>MCU</span></div></div>
+      <div class="project-card glass reveal-item" data-category="web"><div class="project-header"><span class="project-icon">&#128722;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View E-Commerce Website project on GitHub">&#128279;</a></div><h3>E-Commerce Website</h3><p>Full-stack styled e-commerce website featuring product listings, cart functionality, and a user-friendly interface.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+      <div class="project-card glass reveal-item" data-category="web"><div class="project-header"><span class="project-icon">&#129518;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Scientific Calculator project on GitHub">&#128279;</a></div><h3>Scientific Calculator</h3><p>Responsive web-based calculator capable of handling basic to advanced mathematical operations.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+      <div class="project-card glass reveal-item" data-category="web"><div class="project-header"><span class="project-icon">&#128241;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View QR Code Generator project on GitHub">&#128279;</a></div><h3>QR Code Generator</h3><p>Web-based QR code generator converting text or URLs into scannable QR codes using JavaScript libraries.</p><div class="project-tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div>
+      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#127979;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Attendance Management System project on GitHub">&#128279;</a></div><h3>Attendance Management System</h3><p>Object-oriented system to efficiently store, update, and manage student attendance records.</p><div class="project-tags"><span>Java</span><span>OOP</span><span>Database</span></div></div>
+      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#127807;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Smart Plant Guardian project on GitHub">&#128279;</a></div><h3>Smart Plant Guardian</h3><p>Automated planting system monitoring soil moisture and controlling water supply for optimal plant growth.</p><div class="project-tags"><span>Sensors</span><span>Automation</span><span>IoT</span></div></div>
+      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#127968;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Smart Home System project on GitHub">&#128279;</a></div><h3>Smart Home System</h3><p>Home automation enabling remote control of appliances using sensors, microcontrollers, and wireless communication.</p><div class="project-tags"><span>IoT</span><span>Wireless</span><span>Automation</span></div></div>
+      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#127752;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View ColorTrace project on GitHub">&#128279;</a></div><h3>ColorTrace</h3><p>Color detection and tracking tool processing colors from images or input data. Also a published research paper.</p><div class="project-tags"><span>Python</span><span>Image Processing</span><span>Research</span></div></div>
+      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#128177;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Currency Converter project on GitHub">&#128279;</a></div><h3>Currency Converter</h3><p>Console-based currency converter performing real-time conversions between major currencies using conditional logic.</p><div class="project-tags"><span>C</span><span>CLI</span><span>Logic</span></div></div>
+      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#128230;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View FileFlax Project on GitHub">&#128279;</a></div><h3>FileFlax Project</h3><p>File management system for organizing, storing, and managing files efficiently with a simple user interface.</p><div class="project-tags"><span>Software</span><span>File System</span><span>UI</span></div></div>
+      <div class="project-card glass reveal-item" data-category="software"><div class="project-header"><span class="project-icon">&#128228;</span><a href="https://github.com/AlnomanRobin" target="_blank" rel="noopener" class="proj-link" aria-label="View Voting System project on GitHub">&#128279;</a></div><h3>Voting System</h3><p>Secure voting system with vote casting, validation, counting, and result generation features.</p><div class="project-tags"><span>Security</span><span>Logic</span><span>System Design</span></div></div>
     </div>
   </div>
 </section>

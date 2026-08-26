@@ -1,25 +1,33 @@
-# Al Noman Robin Portfolio
+# MD Al Noman Robin Mrida – Personal Portfolio 2026
 
-A responsive personal portfolio website for **MD Al Noman Robin Mrida**, showcasing robotics, machine learning, web development, research, projects, experience, and contact links.
+A responsive personal developer and researcher portfolio website for **MD Al Noman Robin Mrida** — Computer Science & Engineering student, Robotics enthusiast, ML researcher, and President of Dhaka International University Robotics Club (DIURC).
+
+---
 
 ## Features
 
-- Responsive portfolio layout for desktop and mobile
-- Animated neural-network loading screen
-- Interactive particle background
-- Dark and light theme toggle with saved preference
-- Animated role text and project counters
-- Sections for about, skills, experience, projects, research, achievements, and contact
-- Downloadable CV
-- Links to LinkedIn, GitHub, Facebook, and Codeforces
+- **Futuristic Cyberpunk / Sci-Fi Aesthetic**: Custom neural network loader canvas, dynamic ambient particle background, robotic scanner HUD, and glassmorphism styling.
+- **Fully Responsive & Adaptive**: Fluid scaling and touch-friendly navigation across mobile, tablet, laptop, desktop, and 4K viewports.
+- **Theme Switcher**: Seamless toggle between Cyber Dark Mode and Day / Light Mode with saved preference.
+- **Interactive Modules**:
+  - **Dynamic Typing Terminal**: Showcases engineering and leadership roles.
+  - **Interactive 3D Orbital Profile Frame**: Dynamic orbital glow nodes and rotating planetary rings.
+  - **Skills & Technical Arsenal**: Categorized technical competencies.
+  - **Interactive Experience & Research Timeline**: Clean connected timeline highlighting leadership and publications.
+  - **Filterable Projects Grid**: Category-based sorting for Robotics, Web, and Software projects.
+  - **Accessible & SEO Optimized**: Semantic HTML5 markup, ARIA labels, and touch target standards.
+- **Direct Actions**: Downloadable CV and integrated contact form.
+
+---
 
 ## Tech Stack
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- HTML Canvas API
-- Google Fonts: Orbitron, Inter, and JetBrains Mono
+- **Structure**: Semantic HTML5
+- **Styling**: Vanilla CSS3 (Custom Properties, CSS Grid, Flexbox, Fluid Clamp Typography, Glassmorphism)
+- **Interactivity**: Vanilla JavaScript (ES6+, Canvas API, IntersectionObserver API)
+- **Fonts**: Google Fonts (Orbitron, Inter, JetBrains Mono)
+
+---
 
 ## Project Structure
 
@@ -34,39 +42,40 @@ A responsive personal portfolio website for **MD Al Noman Robin Mrida**, showcas
 └── Document/        # Supporting documents
 ```
 
+---
+
 ## Run Locally
 
 No installation or build step is required.
 
 1. Clone the repository:
-
    ```bash
    git clone https://github.com/AlnomanRobin/Protfollio-2026.git
    cd Protfollio-2026
    ```
 
-2. Open `index.html` in a browser.
+2. Open `index.html` in your browser, or use VS Code's **Live Server** extension.
 
-For a better development experience, use the **Live Server** extension in VS Code and choose **Open with Live Server** on `index.html`.
+---
 
 ## Deploy With GitHub Pages
 
-1. Push the project to a GitHub repository.
-2. Open the repository on GitHub and go to **Settings > Pages**.
+1. Push the project to your GitHub repository.
+2. Open the repository on GitHub and navigate to **Settings > Pages**.
 3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Select the `main` branch and the `/ (root)` folder.
-5. Click **Save** and open the generated Pages URL.
+4. Select the `main` branch and `/ (root)` folder, then click **Save**.
 
-## Customize
+---
 
-- Update personal text, project details, and social links in `index.html`.
-- Update colors, typography, and responsive styles in `style.css`.
-- Update animations and interactive behavior in `script.js`.
-- Replace `Profile.png`, `Favicon.jpg`, and `My_CV.pdf` with your own assets when needed.
+## Contact & Links
 
-## Contact
+- **LinkedIn**: [al-noman-robin](https://linkedin.com/in/al-noman-robin)
+- **GitHub**: [AlnomanRobin](https://github.com/AlnomanRobin)
+- **Facebook**: [AlnomanRobin2.0](https://www.facebook.com/AlnomanRobin2.0)
+- **Codeforces**: [Alnoman_Robin](https://codeforces.com/profile/Alnoman_Robin)
 
-- GitHub: [AlnomanRobin](https://github.com/AlnomanRobin)
-- LinkedIn: [al-noman-robin](https://linkedin.com/in/al-noman-robin)
-- Facebook: [AlnomanRobin2.0](https://www.facebook.com/AlnomanRobin2.0)
-- Codeforces: [Alnoman_Robin](https://codeforces.com/profile/Alnoman_Robin)
+---
+
+## License
+
+&copy; 2026 MD Al Noman Robin Mrida. All rights reserved.
